@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.tmp
+desktop-kit.config.json
+desktop-kit.last.json
+.DS_Store
+Thumbs.db
+work/

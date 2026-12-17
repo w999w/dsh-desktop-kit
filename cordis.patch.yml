@@ -1,0 +1,25 @@
+# dsh-desktop-kit：DSH 桌面工具一体化插件（窗口记忆 + 重启/仅关闭）
+# 独立 bundle，不修改 DSH 安装文件。禁用或卸载本 bundle 即恢复默认行为。
+# 设置：设置 → 桌面工具包（实时保存到 profile 的 desktop-kit.config.json）。
+- insert:
+    - id: desktop-kit
+      name: 'dsh-desktop-kit'
+      config:
+        # —— 重启/仅关闭 ——
+        allowRestart: true
+        confirm: true
+        exePath: ''
+        platformAuth: true
+        entryPanel: true
+        entryFooter: true
+        entryHeader: true
+        entrySettingsRow: true
+        entryTitlebar: true
+        # —— DSH 窗口记忆 ——
+        windowEnabled: true
+        windowRestoreOnStart: true
+        windowDebounceMs: 1200
+        windowPollMs: 400
+        # 进程名（一般无需修改）
+        window:
+          processName: 'DeepSeek Harness.exe'

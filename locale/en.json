@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Desktop kit (window memory + restart)",
+    "description": "All-in-one DSH desktop plugin: remembers the main window's size, position and maximized state across restarts, and provides safe one-click restart/close. Disable or uninstall to return to stock behavior."
+  }
+}

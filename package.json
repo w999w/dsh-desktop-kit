@@ -1,0 +1,69 @@
+{
+  "name": "dsh-desktop-kit",
+  "version": "1.1.1",
+  "type": "module",
+  "description": "DSH 桌面工具一体化插件：记住主窗口大小/位置/最大化状态，并提供安全的一键重启与仅关闭。包含借鉴自官方 MIT 项目 dsh-restart-now 的重启功能。Windows x64。",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "native/bin/dsh-desktop-kit-window-helper.exe",
+    "native/WindowMemoryHelper.cs",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/w999w/dsh-desktop-kit.git"
+  },
+  "homepage": "https://github.com/w999w/dsh-desktop-kit#readme",
+  "bugs": {
+    "url": "https://github.com/w999w/dsh-desktop-kit/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "desktop",
+    "window-memory",
+    "restart"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-0"
+  },
+  "os": [
+    "win32"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    },
+    "windowMemory": {
+      "helper": "native/bin/dsh-desktop-kit-window-helper.exe"
+    }
+  }
+}
