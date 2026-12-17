@@ -1,6 +1,6 @@
 {
   "name": "dsh-desktop-kit",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "module",
   "description": "DSH 桌面工具一体化插件：记住主窗口大小/位置/最大化状态，并提供安全的一键重启与仅关闭。包含借鉴自官方 MIT 项目 dsh-restart-now 的重启功能。Windows x64。",
   "main": "lib/index.js",
