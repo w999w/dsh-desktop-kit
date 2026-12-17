@@ -41,6 +41,12 @@ DSH 桌面工具一体化插件（Windows x64）。一个可整体卸载的 bund
 ### 上次重启 / 关闭
 显示上一次重启或关闭的回执（耗时、失败原因等）。
 
+### 版本与更新
+- 显示当前插件版本与代码来源（GitHub 仓库）。
+- 点击「检查更新」会读取 GitHub 仓库的 `package.json` 与提交记录（raw + Atom 源，不依赖 GitHub API 配额），显示是否已是最新版本、是否有新提交或新版本。
+- 检查结果缓存到 `DSH_HOME/dsh-desktop-kit/update-check.json`，设置页会显示上次检查时间。
+- 发现新版本时，请在插件管理器中更新（需要新版本号与新的提交）。
+
 ## 配置项（持久化位置）
 
 界面修改保存到 profile 的 `desktop-kit.config.json`；`cordis.patch.yml` 的 `config` 块提供默认值；优先级：内置默认 < patch config < 本机配置文件。
